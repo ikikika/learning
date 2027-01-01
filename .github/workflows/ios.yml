@@ -1,0 +1,20 @@
+name: iOS
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test
+        run: |
+          xcodebuild \
+            -project TaskFlow.xcodeproj \
+            -scheme TaskFlow \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            -derivedDataPath .derivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            test

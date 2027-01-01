@@ -1,0 +1,369 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* TaskFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* TaskFlowApp.swift */; };
+		B00000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* RootView.swift */; };
+		B00000000000000000000003 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000003 /* APIClient.swift */; };
+		B00000000000000000000004 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000004 /* AuthService.swift */; };
+		B00000000000000000000005 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* KeychainStore.swift */; };
+		B00000000000000000000006 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000006 /* Models.swift */; };
+		B00000000000000000000007 /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000007 /* ReminderScheduler.swift */; };
+		B00000000000000000000008 /* TaskFlowStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000008 /* TaskFlowStore.swift */; };
+		B00000000000000000000009 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000009 /* AuthView.swift */; };
+		B00000000000000000000010 /* BoardListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000010 /* BoardListView.swift */; };
+		B00000000000000000000011 /* BoardDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000011 /* BoardDetailView.swift */; };
+		B00000000000000000000012 /* CardDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000012 /* CardDetailView.swift */; };
+		B00000000000000000000013 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000013 /* DashboardView.swift */; };
+		B00000000000000000000014 /* InboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000014 /* InboxView.swift */; };
+		B00000000000000000000015 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000015 /* SettingsView.swift */; };
+		B00000000000000000000016 /* TaskFlowErrorAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000016 /* TaskFlowErrorAlert.swift */; };
+		B00000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000018 /* Assets.xcassets */; };
+		B00000000000000000000018 /* TaskFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000019 /* TaskFlowTests.swift */; };
+		B00000000000000000000019 /* TaskFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000020 /* TaskFlowUITests.swift */; };
+		B00000000000000000000020 /* DebouncedSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000024 /* DebouncedSearch.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F00000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D00000000000000000000001;
+			remoteInfo = TaskFlow;
+		};
+		F00000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D00000000000000000000001;
+			remoteInfo = TaskFlow;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C00000000000000000000001 /* TaskFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowApp.swift; sourceTree = "<group>"; };
+		C00000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C00000000000000000000003 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		C00000000000000000000004 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		C00000000000000000000005 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		C00000000000000000000006 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		C00000000000000000000007 /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		C00000000000000000000008 /* TaskFlowStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowStore.swift; sourceTree = "<group>"; };
+		C00000000000000000000009 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		C00000000000000000000010 /* BoardListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardListView.swift; sourceTree = "<group>"; };
+		C00000000000000000000011 /* BoardDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardDetailView.swift; sourceTree = "<group>"; };
+		C00000000000000000000012 /* CardDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardDetailView.swift; sourceTree = "<group>"; };
+		C00000000000000000000013 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		C00000000000000000000014 /* InboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxView.swift; sourceTree = "<group>"; };
+		C00000000000000000000015 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C00000000000000000000016 /* TaskFlowErrorAlert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowErrorAlert.swift; sourceTree = "<group>"; };
+		C00000000000000000000017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C00000000000000000000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C00000000000000000000019 /* TaskFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowTests.swift; sourceTree = "<group>"; };
+		C00000000000000000000020 /* TaskFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskFlowUITests.swift; sourceTree = "<group>"; };
+		C00000000000000000000021 /* TaskFlow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TaskFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000022 /* TaskFlowTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TaskFlowTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000023 /* TaskFlowUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TaskFlowUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000024 /* DebouncedSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebouncedSearch.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000003 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000002 /* TaskFlow */,
+				A00000000000000000000003 /* TaskFlowTests */,
+				A00000000000000000000004 /* TaskFlowUITests */,
+				A00000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000002 /* TaskFlow */ = {
+			isa = PBXGroup;
+			path = TaskFlow;
+			sourceTree = "<group>";
+			children = (
+				A00000000000000000000006 /* App */,
+				A00000000000000000000007 /* Core */,
+				A00000000000000000000008 /* Features */,
+				A00000000000000000000009 /* Shared */,
+				A00000000000000000000010 /* Resources */,
+			);
+		};
+		A00000000000000000000006 /* App */ = {isa = PBXGroup; path = App; sourceTree = "<group>"; children = (C00000000000000000000001, C00000000000000000000002, ); };
+		A00000000000000000000007 /* Core */ = {isa = PBXGroup; path = Core; sourceTree = "<group>"; children = (C00000000000000000000003, C00000000000000000000004, C00000000000000000000005, C00000000000000000000006, C00000000000000000000007, C00000000000000000000008, C00000000000000000000024, ); };
+		A00000000000000000000008 /* Features */ = {
+			isa = PBXGroup;
+			path = Features;
+			sourceTree = "<group>";
+			children = (
+				A00000000000000000000011 /* Auth */,
+				A00000000000000000000012 /* Boards */,
+				A00000000000000000000013 /* Cards */,
+				A00000000000000000000014 /* Dashboard */,
+				A00000000000000000000015 /* Settings */,
+			);
+		};
+		A00000000000000000000011 /* Auth */ = {isa = PBXGroup; path = Auth; sourceTree = "<group>"; children = (C00000000000000000000009, ); };
+		A00000000000000000000012 /* Boards */ = {isa = PBXGroup; path = Boards; sourceTree = "<group>"; children = (C00000000000000000000010, C00000000000000000000011, ); };
+		A00000000000000000000013 /* Cards */ = {isa = PBXGroup; path = Cards; sourceTree = "<group>"; children = (C00000000000000000000012, ); };
+		A00000000000000000000014 /* Dashboard */ = {isa = PBXGroup; path = Dashboard; sourceTree = "<group>"; children = (C00000000000000000000013, ); };
+		A00000000000000000000015 /* Settings */ = {isa = PBXGroup; path = Settings; sourceTree = "<group>"; children = (C00000000000000000000014, C00000000000000000000015, ); };
+		A00000000000000000000009 /* Shared */ = {isa = PBXGroup; path = Shared; sourceTree = "<group>"; children = (C00000000000000000000016, ); };
+		A00000000000000000000010 /* Resources */ = {isa = PBXGroup; path = Resources; sourceTree = "<group>"; children = (C00000000000000000000017, C00000000000000000000018, ); };
+		A00000000000000000000003 /* TaskFlowTests */ = {isa = PBXGroup; path = TaskFlowTests; sourceTree = "<group>"; children = (C00000000000000000000019, ); };
+		A00000000000000000000004 /* TaskFlowUITests */ = {isa = PBXGroup; path = TaskFlowUITests; sourceTree = "<group>"; children = (C00000000000000000000020, ); };
+		A00000000000000000000005 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (C00000000000000000000021, C00000000000000000000022, C00000000000000000000023, ); };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D00000000000000000000001 /* TaskFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000000000000000000001 /* Build configuration list for PBXNativeTarget "TaskFlow" */;
+			buildPhases = (F20000000000000000000001 /* Sources */, F10000000000000000000001 /* Frameworks */, F30000000000000000000001 /* Resources */, );
+			buildRules = ();
+			dependencies = ();
+			name = TaskFlow;
+			productName = TaskFlow;
+			productReference = C00000000000000000000021 /* TaskFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D00000000000000000000002 /* TaskFlowTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000000000000000000002 /* Build configuration list for PBXNativeTarget "TaskFlowTests" */;
+			buildPhases = (F20000000000000000000002 /* Sources */, F10000000000000000000002 /* Frameworks */, F30000000000000000000002 /* Resources */, );
+			buildRules = ();
+			dependencies = (F40000000000000000000001 /* PBXTargetDependency */, );
+			name = TaskFlowTests;
+			productName = TaskFlowTests;
+			productReference = C00000000000000000000022 /* TaskFlowTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D00000000000000000000003 /* TaskFlowUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000000000000000000003 /* Build configuration list for PBXNativeTarget "TaskFlowUITests" */;
+			buildPhases = (F20000000000000000000003 /* Sources */, F10000000000000000000003 /* Frameworks */, F30000000000000000000003 /* Resources */, );
+			buildRules = ();
+			dependencies = (F40000000000000000000002 /* PBXTargetDependency */, );
+			name = TaskFlowUITests;
+			productName = TaskFlowUITests;
+			productReference = C00000000000000000000023 /* TaskFlowUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D00000000000000000000001 = {CreatedOnToolsVersion = 16.0; };
+					D00000000000000000000002 = {CreatedOnToolsVersion = 16.0; TestTargetID = D00000000000000000000001; };
+					D00000000000000000000003 = {CreatedOnToolsVersion = 16.0; TestTargetID = D00000000000000000000001; };
+				};
+			};
+			buildConfigurationList = E10000000000000000000004 /* Build configuration list for PBXProject "TaskFlow" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = A00000000000000000000001;
+			productRefGroup = A00000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (D00000000000000000000001, D00000000000000000000002, D00000000000000000000003, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F30000000000000000000001 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000017 /* Assets.xcassets in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+		F30000000000000000000002 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		F30000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F20000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000001,
+				B00000000000000000000002,
+				B00000000000000000000003,
+				B00000000000000000000004,
+				B00000000000000000000005,
+				B00000000000000000000006,
+				B00000000000000000000007,
+				B00000000000000000000008,
+				B00000000000000000000009,
+				B00000000000000000000010,
+				B00000000000000000000011,
+				B00000000000000000000012,
+				B00000000000000000000013,
+				B00000000000000000000014,
+				B00000000000000000000015,
+				B00000000000000000000016,
+				B00000000000000000000020,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20000000000000000000002 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000018, ); runOnlyForDeploymentPostprocessing = 0; };
+		F20000000000000000000003 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000019, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F40000000000000000000001 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = D00000000000000000000001 /* TaskFlow */; targetProxy = F00000000000000000000001 /* PBXContainerItemProxy */; };
+		F40000000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = D00000000000000000000001 /* TaskFlow */; targetProxy = F00000000000000000000002 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E20000000000000000000001 /* Debug project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E20000000000000000000002 /* Release project */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E20000000000000000000003 /* Debug app */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TaskFlow/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ikikika.taskflow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E20000000000000000000004 /* Release app */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TaskFlow/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ikikika.taskflow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E20000000000000000000005 /* Debug unit tests */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ikikika.taskflow.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TaskFlow.app/TaskFlow";
+			};
+			name = Debug;
+		};
+		E20000000000000000000006 /* Release unit tests */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ikikika.taskflow.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TaskFlow.app/TaskFlow";
+			};
+			name = Release;
+		};
+		E20000000000000000000007 /* Debug UI tests */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ikikika.taskflow.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TaskFlow;
+			};
+			name = Debug;
+		};
+		E20000000000000000000008 /* Release UI tests */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ikikika.taskflow.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TaskFlow;
+			};
+			name = Release;
+		};
+		E20000000000000000000009 /* Debug project config */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; name = Debug; };
+		E20000000000000000000010 /* Release project config */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E10000000000000000000001 /* Build configuration list for PBXNativeTarget "TaskFlow" */ = {isa = XCConfigurationList; buildConfigurations = (E20000000000000000000003, E20000000000000000000004, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E10000000000000000000002 /* Build configuration list for PBXNativeTarget "TaskFlowTests" */ = {isa = XCConfigurationList; buildConfigurations = (E20000000000000000000005, E20000000000000000000006, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E10000000000000000000003 /* Build configuration list for PBXNativeTarget "TaskFlowUITests" */ = {isa = XCConfigurationList; buildConfigurations = (E20000000000000000000007, E20000000000000000000008, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E10000000000000000000004 /* Build configuration list for PBXProject "TaskFlow" */ = {isa = XCConfigurationList; buildConfigurations = (E20000000000000000000001, E20000000000000000000002, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000000000000000000001 /* Project object */;
+}
